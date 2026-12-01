@@ -9,7 +9,7 @@ const USER_CONFIG = {
   role:       "PhD Student",
   university: "The Hong Kong University of Science and Technology (HKUST)",
   email:      "runjin.guo@connect.ust.hk",
-  bio:        "My research interests lie at the intersection of strategy, innovation, and organizational theory. More specifically, I am interested in how organizations and individuals are influenced by and react to societal and technological changes, and I explore these topics through the theoretical lens of institutional theory, gender, social evaluation, and ecosystems.",
+  bio:        "My research interests lie in how organizations and individuals navigate their institutional and social environments, with a focus on social evaluation, entrepreneurial financing, and the distinctive challenges faced by female actors in these environments.",
   photo:      "image/profile.jpeg",   // 与 index.html 中的路径一致
 
   links: {
