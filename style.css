@@ -844,6 +844,7 @@ img {
 
     .hero-description {
         max-width: 100%;
+        text-align: left;
     }
 
     .hero-cta {
