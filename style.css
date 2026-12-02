@@ -310,7 +310,7 @@ img {
 }
 
 .hero-description {
-    font-size: 0.95rem;
+    font-size: 1.0625rem;
     color: var(--text-secondary);
     line-height: 1.7;
     max-width: 540px;
@@ -843,6 +843,7 @@ img {
     }
 
     .hero-description {
+        font-size: 0.95rem;
         max-width: 100%;
         text-align: left;
     }
