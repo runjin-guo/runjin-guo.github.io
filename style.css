@@ -932,3 +932,8 @@ img {
     .hero-content { grid-template-columns: minmax(0, 1fr) 260px; gap: 28px; padding: 32px; }
     .image-frame { width: 260px; height: 310px; }
 }
+
+/* Biography links share the surrounding text color. */
+.hero-description a {
+    color: inherit;
+}
