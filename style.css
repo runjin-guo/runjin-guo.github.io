@@ -273,7 +273,7 @@ img {
     margin: 0 auto;
     width: 100%;
     display: grid;
-    grid-template-columns: 1fr 380px;  /* 右侧列加宽，给大照片留空间 */
+    grid-template-columns: minmax(0, 1fr) 320px;
     gap: var(--space-2xl);
     align-items: center;
     background: var(--bg-card);
@@ -312,13 +312,13 @@ img {
 .hero-description {
     font-size: 17px;
     color: var(--text-secondary);
-    line-height: 1.5;
-    max-width: 540px;
+    line-height: 1.65;
+    max-width: 600px;
     margin-bottom: var(--space-xl);
 }
 
 .hero-description p {
-    margin-bottom: 18px;
+    margin-bottom: 22px;
 }
 .hero-description p:last-child {
     margin-bottom: 0;
@@ -380,8 +380,8 @@ img {
 }
 
 .image-frame {
-    width: 360px;        /* 原 320px，改大 */
-    height: 420px;       /* 原 380px，改大 */
+    width: 320px;
+    height: 380px;
     border-radius: var(--radius-lg);
     overflow: hidden;
     background: var(--bg-tertiary);
@@ -834,7 +834,8 @@ img {
 
     .hero-content {
         grid-template-columns: 1fr;
-        padding: var(--space-xl) var(--space-lg);
+        padding: 28px 20px;
+        gap: 28px;
         text-align: left;
     }
 
@@ -849,7 +850,7 @@ img {
     }
 
     .hero-description p {
-        margin-bottom: 15px;
+        margin-bottom: 20px;
     }
 
     .hero-cta {
@@ -923,3 +924,11 @@ img {
 
 .skip-link { position: absolute; top: -40px; left: 0; background: var(--text-primary); color: var(--bg-primary); padding: 8px 16px; z-index: 9999; font-size: 0.875rem; transition: top 0.2s; }
 .skip-link:focus { top: 0; }
+
+/* Keep research emphasis readable without dominating the paragraph. */
+.hero-description strong { font-weight: 600; }
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .hero-content { grid-template-columns: minmax(0, 1fr) 260px; gap: 28px; padding: 32px; }
+    .image-frame { width: 260px; height: 310px; }
+}
