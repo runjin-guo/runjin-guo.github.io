@@ -9,7 +9,7 @@ const USER_CONFIG = {
   role:       "PhD Student",
   university: "The Hong Kong University of Science and Technology (HKUST)",
   email:      "runjin.guo@connect.ust.hk",
-  bio:        "My research interests lie in how organizations and individuals navigate their institutional and social environments, with a focus on social evaluation, entrepreneurial financing, and the distinctive challenges faced by female actors in these environments.",
+  bio:        "I am interested in how organizations and individuals navigate their institutional and social environments.",
   photo:      "image/profile.jpeg",   // 与 index.html 中的路径一致
 
   links: {
